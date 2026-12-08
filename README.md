@@ -1,6 +1,6 @@
 # dsh-subagent-grok
 
-面向 **DeepSeek Harness 0.2.2-rc.3** 的 Grok Build 一次性子代理插件。
+面向 **DeepSeek Harness 0.2.2-rc.5** 的 Grok Build 一次性子代理插件。
 沿用官方 `@deepseek-ai/dsh-subagent-codex` 的 Cordis Provider、公共子代理工具、
 子进程服务与运行句柄结构，协议层改为 Grok 原生 ACP。
 
@@ -18,17 +18,17 @@
 
 ## 安装
 
-发布压缩包内含可安装的 `dsh-subagent-grok-0.1.0.tgz` 和完整源码目录。
+发布压缩包内含可安装的 `dsh-subagent-grok-0.1.1.tgz` 和完整源码目录。
 在 `.tgz` 所在目录，通过现有 DSH CLI 安装到需要的 Profile：
 
 ```powershell
-dsh plugin --profile web add ./dsh-subagent-grok-0.1.0.tgz
+dsh plugin --profile web add ./dsh-subagent-grok-0.1.1.tgz
 ```
 
 如平时通过 npx 启动 Harness：
 
 ```powershell
-npx @deepseek-ai/dsh@0.2.2-rc.3 plugin --profile web add ./dsh-subagent-grok-0.1.0.tgz
+npx @deepseek-ai/dsh@0.2.2-rc.5 plugin --profile web add ./dsh-subagent-grok-0.1.1.tgz
 ```
 
 将 `web` 替换为实际 Profile 名称，按安装器提示加载配置层或重启。
@@ -90,10 +90,9 @@ node scripts/build.mjs
 npm pack --ignore-scripts --offline
 ```
 
-依赖按 Harness `0.2.2-rc.3` 固定；Cordis 和 Schemastery 使用该源码基线的版本系列。
+依赖按 Harness `0.2.2-rc.5` 固定；Cordis 和 Schemastery 使用该源码基线的版本系列。
 安装仍需由 DSH 的包管理器解析这些依赖。
 
-**按用户要求，本次只编码、生成 JavaScript 和打包；未运行测试、类型检查、插件加载检查、
-真实 CLI 任务或安装验证。兼容版本是实现目标，尚未经运行测试确认。**
+**0.2.2-rc.5 兼容性更新：依赖固定从 rc.3 提升到 rc.5，共享 Provider / Run / Wire 接缝已对照官方 `@deepseek-ai/dsh-subagent-codex@0.2.2-rc.5` 核对，并在 Desktop profile 中验证了安装与插件加载；真实 Grok CLI 任务未运行测试。**
 
 许可：MIT。原版架构和共享实现的来源见 `NOTICE`、`LICENSE`。
