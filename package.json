@@ -30,7 +30,7 @@
   "engines": {
     "node": ">=24.9.0"
   },
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/AshenJyy/dsh-subagent-grok.git"

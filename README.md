@@ -95,4 +95,6 @@ npm pack --ignore-scripts --offline
 
 **0.2.2-rc.5 兼容性更新：依赖固定从 rc.3 提升到 rc.5，共享 Provider / Run / Wire 接缝已对照官方 `@deepseek-ai/dsh-subagent-codex@0.2.2-rc.5` 核对，并在 Desktop profile 中验证了安装与插件加载；真实 Grok CLI 任务未运行测试。**
 
-许可：MIT。原版架构和共享实现的来源见 `NOTICE`、`LICENSE`。
+原版架构和共享实现的来源见 `NOTICE`、`LICENSE`。
+
+原创部分采用 [MIT-NC](LICENSE)，商用需事先取得书面许可。DeepSeek 上游代码保留 MIT 许可，详见 [NOTICE](NOTICE)。
